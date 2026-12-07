@@ -6,12 +6,9 @@ a{
 @media screen and (min-width:1100px){
     
 body {
-    width: 96vw;
-    padding: 2%;
+    width: 100vw;
     background-color: #666;
     color: azure;
-    display: flex;
-    flex-direction: column;
 }
 
 h1 {
@@ -129,21 +126,14 @@ h1 {
     text-align: left;
 }
 
-#botBlock hr {
-    padding: 0%;
-}
-
 }
 
 @media  screen and (min-width: 525px) and (max-width: 1099px) {
 
 body {
-    padding: 1%;
-    width: 96vw;
+    width: 100vw;
     background-color: #666;
     color: azure;
-    display: grid;
-    flex-direction: column;
 }
 
 h1 {
@@ -157,7 +147,6 @@ h1 {
 #topBlock {
     background-color: black;
     color: white;
-    flex: auto;
     padding: 2%;
     border-bottom: 1px white solid;
 }
@@ -256,8 +245,6 @@ h1 {
     border-top: 1px white solid;
     background-color: black;
     color: white;
-    flex-wrap: wrap;
-    flex: auto;
     padding:1%;
     text-align: left;
 }
@@ -267,12 +254,9 @@ h1 {
 @media  screen and (max-width: 524px) {
     
     body {
-    padding: 0%;
-    width: 96vw;
+    width: 100vw;
     background-color: #666;
     color: azure;
-    display: grid;
-    flex-direction: column;
     font-size: x-small;
 }
 
@@ -384,14 +368,8 @@ h1 {
         border-top: 1px white solid;
     background-color: black;
     color: white;
-    flex-wrap: wrap;
-    flex: auto;
     padding:1%;
     text-align: left;
-}
-
-#botBlock hr {
-    padding: 0%;
 }
 
 }
