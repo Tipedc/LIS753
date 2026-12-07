@@ -1,1 +1,235 @@
+a{
+    text-decoration: underline;
+    color: whitesmoke;
+}
+
+@media screen and (min-width:1100px){
+    
+body {
+    width: 100vw;
+    background-color: #666;
+    color: azure;
+}
+
+h1 {
+    font-size: xx-large;
+}
+
+h2 {
+    color: darkred;
+}
+
+img {
+    width: 40%;
+    margin: 2%;
+    border: 1px white solid;
+    flex:1;
+}
+
+#navBar {
+    text-align: right;
+}
+
+#topBlock {
+    background-color: black;
+    color: white;
+    flex: auto;
+    padding: 2%;
+    border-bottom: 1px white solid;
+}
+
+#aboutBlock {
+    display: inline-flex;
+}
+
+#textMission {
+    background-color: black;
+    color: white;
+    width: 40%;
+    flex: 1;
+    margin: 2%;
+    padding: 2%;
+    font-size: x-large;
+    border: 1px white solid;
+}
+
+#quoteText {
+    font-style: italic;
+    padding-left: 7%;
+    padding-right: 7%;
+    padding-bottom: 5%;
+    padding-top: 5%;
+}
+
+#textOrigin {
+    background-color: black;
+    color: white;
+    padding: 2%;
+    margin: 2%;
+    font-size: x-large;
+    border: 1px white solid;
+}
+
+#botBlock {
+    border-top: 1px white solid;
+    background-color: black;
+    color: white;
+    padding:1%;
+    text-align: left;
+}
+
+}
+
+@media  screen and (min-width: 525px) and (max-width: 1099px) {
+
+body {
+    width: 100vw;
+    background-color: #666;
+    color: azure;
+}
+
+h1 {
+    font-size: xx-large;
+}
+
+h2 {
+    color: darkred;
+}
+
+img {
+    width: 40%;
+    margin: 2%;
+    border: 1px white solid;
+    flex:1;
+}
+
+#navBar {
+    text-align: right;
+}
+
+#topBlock {
+    background-color: black;
+    color: white;
+    flex: auto;
+    padding: 2%;
+    border-bottom: 1px white solid;
+}
+
+#aboutBlock {
+    display: inline-flex;
+}
+
+#textMission {
+    background-color: black;
+    color: white;
+    width: 40%;
+    flex: 1;
+    margin: 2%;
+    padding: 2%;
+    font-size: large;
+    border: 1px white solid;
+}
+
+#quoteText {
+    font-style: italic;
+    padding-left: 7%;
+    padding-right: 7%;
+    padding-bottom: 5%;
+    padding-top: 5%;
+}
+
+#textOrigin {
+    background-color: black;
+    color: white;
+    padding: 2%;
+    margin: 2%;
+    font-size: large;
+    border: 1px white solid;
+}
+
+#botBlock {
+    border-top: 1px white solid;
+    background-color: black;
+    color: white;
+    padding:1%;
+    text-align: left;
+}
+
+}
+
+@media  screen and (max-width: 524px) {
+    
+body {
+    width: 100vw;
+    background-color: #666;
+    color: azure;
+}
+
+h1 {
+    font-size: xx-large;
+}
+
+h2 {
+    color: darkred;
+}
+
+img {
+    width: 96vw;
+    margin: 2%;
+    border: 1px white solid;
+    flex:1;
+}
+
+#navBar {
+    text-align: right;
+}
+
+#topBlock {
+    background-color: black;
+    color: white;
+    flex: auto;
+    padding: 2%;
+    border-bottom: 1px white solid;
+}
+
+#aboutBlock {
+    display: grid;
+}
+
+#textMission {
+    background-color: black;
+    color: white;
+    flex: 1;
+    margin: 2%;
+    padding: 2%;
+    font-size: large;
+    border: 1px white solid;
+}
+
+#quoteText {
+    font-style: italic;
+    padding-left: 7%;
+    padding-right: 7%;
+    padding-bottom: 5%;
+    padding-top: 5%;
+}
+
+#textOrigin {
+    background-color: black;
+    color: white;
+    padding: 2%;
+    margin: 2%;
+    font-size: large;
+    border: 1px white solid;
+}
+
+#botBlock {
+    border-top: 1px white solid;
+    background-color: black;
+    color: white;
+    padding:1%;
+    text-align: left;
+}
+
+}
 
