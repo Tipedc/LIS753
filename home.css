@@ -1,1 +1,165 @@
+a{
+    text-decoration: underline;
+    color: whitesmoke;
+}
+
+a:hover {
+    background-color: blue;
+}
+
+@media screen and (min-width:1100px){
+    
+body {
+    width: 96vw;
+    padding: 2%;
+    background-color: grey;
+    color: azure;
+    display: flex;
+    flex-direction: column;
+}
+
+h1 {
+    font-size: xx-large;
+}
+
+#navBar {
+    text-align: right;
+}
+
+#topBlock {
+    background-color: black;
+    color: white;
+    padding: 2%;
+}
+
+#midBlock {
+    width: 100%;
+    display: inline-flex;
+}
+
+#bigBlock {
+    background-image: url("Omen-NOA-Geneva Lux-L1003165.jpg");
+}
+
+#bigBlock h2 {
+    color: darkred;
+}
+
+#botBlock {
+        border-top: 1px white solid;
+    background-color: black;
+    color: white;
+    padding:1%;
+    text-align: left;
+}
+
+#botBlock hr {
+    padding: 0%;
+}
+
+}
+
+@media  screen and (min-width: 525px) and (max-width: 1099px) {
+
+body {
+    padding: 1%;
+    width: 96vw;
+    background-color: grey;
+    color: azure;
+    display: grid;
+    flex-direction: column;
+}
+
+h1 {
+    font-size: xx-large;
+}
+
+#navBar {
+    text-align: right;
+}
+
+#topBlock {
+    background-color: black;
+    color: white;
+    flex: auto;
+    padding: 2%;
+}
+
+#midBlock {
+    display: grid;
+}
+
+#bigBlock {
+    background-image: url("Omen-NOA-Geneva Lux-L1003165.jpg");
+}
+
+#bigBlock h2 {
+    color: darkred;
+}
+
+#botBlock {
+    border-top: 1px white solid;
+    background-color: black;
+    color: white;
+    flex-wrap: wrap;
+    flex: auto;
+    padding:1%;
+    text-align: left;
+}
+
+}
+
+@media  screen and (max-width: 524px) {
+    
+    body {
+    padding: 0%;
+    width: 96vw;
+    background-color: grey;
+    color: azure;
+    display: grid;
+    flex-direction: column;
+    font-size: x-small;
+}
+
+h1 {
+    font-size: xx-large;
+}
+
+#navBar {
+    text-align: right;
+}
+
+#topBlock {
+    background-color: black;
+    color: white;
+    flex: auto;
+    padding: 2%;
+}
+#midBlock {
+    display: grid;
+}
+
+#bigBlock {
+    background-image: url("Omen-NOA-Geneva Lux-L1003165.jpg");
+}
+
+#bigBlock h2 {
+    color: darkred;
+}
+
+#botBlock {
+        border-top: 1px white solid;
+    background-color: black;
+    color: white;
+    flex-wrap: wrap;
+    flex: auto;
+    padding:1%;
+    text-align: left;
+}
+
+#botBlock hr {
+    padding: 0%;
+}
+
+}
 
