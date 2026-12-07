@@ -1,6 +1,7 @@
 a{
     text-decoration: underline;
     color: whitesmoke;
+    padding: 5%;
 }
 
 @media screen and (min-width:1100px){
