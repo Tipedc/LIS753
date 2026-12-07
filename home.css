@@ -3,16 +3,12 @@ a{
     color: whitesmoke;
 }
 
-a:hover {
-    background-color: blue;
-}
-
 @media screen and (min-width:1100px){
     
 body {
     width: 96vw;
     padding: 2%;
-    background-color: grey;
+    background-color: #666;
     color: azure;
     display: flex;
     flex-direction: column;
@@ -34,15 +30,95 @@ h1 {
 
 #midBlock {
     width: 100%;
-    display: inline-flex;
 }
 
 #bigBlock {
     background-image: url("Omen-NOA-Geneva_Lux-L1003165.jpg");
+    background-size: cover;
+    padding: 2%;
+    margin: 2%;
+    margin-bottom: 0%;
+    border: 1px white solid;
 }
 
 #bigBlock h2 {
+    text-align: right;
+    padding-left: 50%;
     color: darkred;
+    font-size: xx-large;
+}
+
+#bigBlock p {
+    margin-top: 40vw;
+    margin-right: 75%;
+    padding-right: 5%;
+    text-align: left;
+    font-size: larger;
+}
+
+#smallBlocks {
+    display: inline-flex;
+}
+
+#leftBlock {
+    background-color: black;
+    flex: 1;
+    text-align: center;
+    padding-top: 0%;
+    padding-bottom: 2%;
+    margin: 2%;
+    border: 1px white solid;
+}
+
+#leftTitle {
+    padding: 2%;
+    border-bottom: 1px white solid;
+    background-color: darkred;
+}
+
+#leftBlock p,a {
+    padding: 5%;
+}
+
+#centerBlock {
+    background-color: black;
+    flex: 1;
+    text-align: center;
+    padding-top: 0%;
+    padding-bottom: 2%;
+    margin-top: 2%;
+    margin-bottom: 2%;
+    border: 1px white solid;
+}
+
+#centerTitle {
+    padding: 2%;
+    border-bottom: 1px white solid;
+    background-color: darkred;
+}
+
+#centerBlock p,a {
+    padding: 5%;
+}
+
+#rightBlock {
+    background-color: black;
+    flex: 1;
+    text-align: center;
+    padding-top: 0%;
+    padding-bottom: 2%;
+    margin: 2%;
+    border: 1px white solid;
+}
+
+#rightTitle {
+    padding: 2%;
+    border-bottom: 1px white solid;
+    background-color: darkred;
+}
+
+#rightBlock p,a {
+    padding: 5%;
 }
 
 #botBlock {
@@ -64,7 +140,7 @@ h1 {
 body {
     padding: 1%;
     width: 96vw;
-    background-color: grey;
+    background-color: #666;
     color: azure;
     display: grid;
     flex-direction: column;
@@ -83,6 +159,7 @@ h1 {
     color: white;
     flex: auto;
     padding: 2%;
+    border-bottom: 1px white solid;
 }
 
 #midBlock {
@@ -91,10 +168,88 @@ h1 {
 
 #bigBlock {
     background-image: url("Omen-NOA-Geneva_Lux-L1003165.jpg");
+    background-size: inherit;
+    padding: 2%;
+    margin: 2%;
+    margin-bottom: 0%;
+    border: 1px white solid;
 }
 
 #bigBlock h2 {
+    padding-left: 50%;
     color: darkred;
+}
+
+#bigBlock p {
+    margin-top: 40vw;
+    margin-right: 50%;
+    padding-right: 5%;
+    text-align: left;
+}
+
+#smallBlocks {
+    display: inline-flex;
+}
+
+#leftBlock {
+    background-color: black;
+    flex: 1;
+    text-align: center;
+    padding-top: 0%;
+    padding-bottom: 2%;
+    margin: 2%;
+    border: 1px white solid;
+}
+
+#leftTitle {
+    padding: 2%;
+    border-bottom: 1px white solid;
+    background-color: darkred;
+}
+
+#leftBlock p,a {
+    padding: 5%;
+}
+
+#centerBlock {
+    background-color: black;
+    flex: 1;
+    text-align: center;
+    padding-top: 0%;
+    padding-bottom: 2%;
+    margin-top: 2%;
+    margin-bottom: 2%;
+    border: 1px white solid;
+}
+
+#centerTitle {
+    padding: 2%;
+    border-bottom: 1px white solid;
+    background-color: darkred;
+}
+
+#centerBlock p,a {
+    padding: 5%;
+}
+
+#rightBlock {
+    background-color: black;
+    flex: 1;
+    text-align: center;
+    padding-top: 0%;
+    padding-bottom: 2%;
+    margin: 2%;
+    border: 1px white solid;
+}
+
+#rightTitle {
+    padding: 2%;
+    border-bottom: 1px white solid;
+    background-color: darkred;
+}
+
+#rightBlock p,a {
+    padding: 5%;
 }
 
 #botBlock {
@@ -114,7 +269,7 @@ h1 {
     body {
     padding: 0%;
     width: 96vw;
-    background-color: grey;
+    background-color: #666;
     color: azure;
     display: grid;
     flex-direction: column;
@@ -126,7 +281,7 @@ h1 {
 }
 
 #navBar {
-    text-align: right;
+    font-size: xx-small;
 }
 
 #topBlock {
@@ -141,10 +296,88 @@ h1 {
 
 #bigBlock {
     background-image: url("Omen-NOA-Geneva_Lux-L1003165.jpg");
+    background-size: cover;
+    padding: 2%;
+    margin: 2%;
+    margin-bottom: 0%;
+    border: 1px white solid;
 }
 
 #bigBlock h2 {
+    padding-left: 50%;
     color: darkred;
+}
+
+#bigBlock p {
+    margin-top: 40vw;
+    margin-right: 50%;
+    padding-right: 5%;
+    text-align: left;
+}
+
+#smallBlocks {
+    display: inline-flex;
+}
+
+#leftBlock {
+    background-color: black;
+    flex: 1;
+    text-align: center;
+    padding-top: 0%;
+    padding-bottom: 2%;
+    margin: 2%;
+    border: 1px white solid;
+}
+
+#leftTitle {
+    padding: 2%;
+    border-bottom: 1px white solid;
+    background-color: darkred;
+}
+
+#leftBlock p,a {
+    padding: 5%;
+}
+
+#centerBlock {
+    background-color: black;
+    flex: 1;
+    text-align: center;
+    padding-top: 0%;
+    padding-bottom: 2%;
+    margin-top: 2%;
+    margin-bottom: 2%;
+    border: 1px white solid;
+}
+
+#centerTitle {
+    padding: 2%;
+    border-bottom: 1px white solid;
+    background-color: darkred;
+}
+
+#centerBlock p,a {
+    padding: 5%;
+}
+
+#rightBlock {
+    background-color: black;
+    flex: 1;
+    text-align: center;
+    padding-top: 0%;
+    padding-bottom: 2%;
+    margin: 2%;
+    border: 1px white solid;
+}
+
+#rightTitle {
+    padding: 2%;
+    border-bottom: 1px white solid;
+    background-color: darkred;
+}
+
+#rightBlock p,a {
+    padding: 5%;
 }
 
 #botBlock {
@@ -162,4 +395,3 @@ h1 {
 }
 
 }
-
