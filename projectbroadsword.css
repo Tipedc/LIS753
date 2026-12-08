@@ -4,6 +4,7 @@ a{
     padding: 5%;
 }
 
+
 @media screen and (min-width:1100px){
     
 body {
@@ -12,7 +13,7 @@ body {
     color: azure;
     background-image: url("q.jpg");
     background-size: contain;
-    overflow: clip;
+    overflow: hidden;
 }
 
 h1 {
@@ -25,7 +26,7 @@ h2 {
 
 img {
     position: absolute;
-    width: 50vw;
+    width: 20%;
     rotate: 180deg;
 }
 
@@ -50,7 +51,7 @@ img {
 }
 
 #reverse {
-    rotate:90deg;
+    rotate: 90deg;
 }
 
 #watching {
@@ -81,7 +82,7 @@ body {
     color: azure;
     background-image: url("q.jpg");
     background-size: contain;
-    overflow: clip;
+    overflow: hidden;
 }
 
 h1 {
@@ -94,7 +95,7 @@ h2 {
 
 img {
     position: absolute;
-    width: 50vw;
+    width: 50%;
     rotate: 180deg;
 }
 
@@ -150,7 +151,6 @@ body {
     color: azure;
     background-image: url("q.jpg");
     background-size: contain;
-    overflow: clip;
 }
 
 h1 {
@@ -163,7 +163,7 @@ h2 {
 
 img {
     position: absolute;
-    width: 50vw;
+    width: 80%;
     rotate: 180deg;
 }
 
@@ -181,24 +181,29 @@ img {
 
 #absolute {
     position: relative;
+    font-size: xx-small;
 }
 
 #loud {
     margin-left: 60%;
+    font-size: xx-small;
 }
 
 #reverse {
     rotate:90deg;
+    font-size: xx-small;
 }
 
 #watching {
     text-align: right;
     margin-left: 60%;
     position: absolute;
+    font-size: xx-small;
 }
 
 #last {
     rotate: 315deg;
+    font-size: xx-small;
 }
 
 #botBlock {
@@ -210,4 +215,3 @@ img {
 }
 
 }
-
