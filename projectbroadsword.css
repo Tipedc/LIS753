@@ -1,1 +1,210 @@
+a{
+    text-decoration: underline;
+    color: whitesmoke;
+    padding: 5%;
+}
+
+@media screen and (min-width:1100px){
+    
+body {
+    width: 100vw;
+    background-color: #666;
+    color: azure;
+    background-image: url("q.jpg");
+    background-size: contain;
+}
+
+h1 {
+    font-size: xx-large;
+}
+
+h2 {
+    color: darkred;
+}
+
+img {
+    position: absolute;
+    width: 50vw;
+    rotate: 180deg;
+}
+
+#navBar {
+    text-align: right;
+}
+
+#topBlock {
+    background-color: black;
+    color: white;
+    flex: auto;
+    padding: 2%;
+    border-bottom: 1px white solid;
+}
+
+#absolute {
+    position: relative;
+}
+
+#loud {
+    margin-left: 60%;
+}
+
+#reverse {
+    rotate:90deg;
+}
+
+#watching {
+    text-align: right;
+    margin-left: 60%;
+    position: absolute;
+}
+
+#last {
+    rotate: 315deg;
+}
+
+#botBlock {
+    border-top: 1px white solid;
+    background-color: black;
+    color: white;
+    padding:1%;
+    text-align: left;
+}
+
+}
+
+@media  screen and (min-width: 525px) and (max-width: 1099px) {
+
+body {
+    width: 100vw;
+    background-color: #666;
+    color: azure;
+    background-image: url("q.jpg");
+    background-size: contain;
+}
+
+h1 {
+    font-size: xx-large;
+}
+
+h2 {
+    color: darkred;
+}
+
+img {
+    position: absolute;
+    width: 50vw;
+    rotate: 180deg;
+}
+
+#navBar {
+    text-align: right;
+}
+
+#topBlock {
+    background-color: black;
+    color: white;
+    flex: auto;
+    padding: 2%;
+    border-bottom: 1px white solid;
+}
+
+#absolute {
+    position: relative;
+}
+
+#loud {
+    margin-left: 60%;
+}
+
+#reverse {
+    rotate:90deg;
+}
+
+#watching {
+    text-align: right;
+    margin-left: 60%;
+    position: absolute;
+}
+
+#last {
+    rotate: 315deg;
+}
+
+#botBlock {
+    border-top: 1px white solid;
+    background-color: black;
+    color: white;
+    padding:1%;
+    text-align: left;
+}
+
+}
+
+@media  screen and (max-width: 524px) {
+    
+body {
+    width: 100vw;
+    background-color: #666;
+    color: azure;
+    background-image: url("q.jpg");
+    background-size: contain;
+}
+
+h1 {
+    font-size: xx-large;
+}
+
+h2 {
+    color: darkred;
+}
+
+img {
+    position: absolute;
+    width: 50vw;
+    rotate: 180deg;
+}
+
+#navBar {
+    text-align: right;
+}
+
+#topBlock {
+    background-color: black;
+    color: white;
+    flex: auto;
+    padding: 2%;
+    border-bottom: 1px white solid;
+}
+
+#absolute {
+    position: relative;
+}
+
+#loud {
+    margin-left: 60%;
+}
+
+#reverse {
+    rotate:90deg;
+}
+
+#watching {
+    text-align: right;
+    margin-left: 60%;
+    position: absolute;
+}
+
+#last {
+    rotate: 315deg;
+}
+
+#botBlock {
+    border-top: 1px white solid;
+    background-color: black;
+    color: white;
+    padding:1%;
+    text-align: left;
+}
+
+}
 
