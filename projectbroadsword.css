@@ -12,6 +12,7 @@ body {
     color: azure;
     background-image: url("q.jpg");
     background-size: contain;
+    overflow: clip;
 }
 
 h1 {
@@ -80,6 +81,7 @@ body {
     color: azure;
     background-image: url("q.jpg");
     background-size: contain;
+    overflow: clip;
 }
 
 h1 {
@@ -148,6 +150,7 @@ body {
     color: azure;
     background-image: url("q.jpg");
     background-size: contain;
+    overflow: clip;
 }
 
 h1 {
